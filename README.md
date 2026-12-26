@@ -11,6 +11,8 @@ Motorq is an industry reference only; this is an independent academic exercise w
 
 ---
 
+**On this page** · [The problem](#the-problem) · [Measured results](#measured-results) · [What we deliberately do not claim](#what-we-deliberately-do-not-claim) · [Architecture](#architecture) · [Quick start](#quick-start)
+
 ## The problem
 
 Drivers plug in at shift end — 17:00 to 21:00, the on-peak window — and every charger draws full
